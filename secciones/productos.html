@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SOPHROS | Contacto</title>
+    <link rel="stylesheet" href="./../css/estilos.css">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.0.13/css/all.css" integrity="sha384-
+iYnCH60H2HRzKxRJjMWjXs0eGQWnrKzSqLRfagAxvFLRN6vtVkGWnZt56N3jp" crossorigin="anonymous">
+    <link rel="icon" href="./../images/sophros-favicon.png">
+</head>
+
+<body>
+    <div class="contenedor">
+        <header>
+            <h1 id="logo">SOPHROS</h1>
+        </header>
+        <main id="bloque-contenido">
+            <div id="separador">
+                <nav>
+                    <ul>
+                        <li><a href="./../index.html">INICIO</a></li>
+                        <li><a href="#">SERVICIOS</a></li>
+                        <li><a href="productos.html">PRODUCTOS</a></li>
+                        <li><a href="#">NOSOTROS</a></li>
+                        <li><a href="contacto.html">CONTACTO</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <main id="bloque-contenido">
+                <h2 class="titulo-principal-contacto">Contacto y Ubicación</h2>
+                <section id="mapas-formulario">
+                    <div class="mapa">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3284.0041939323414!2d-58.39855662341768!3d-34.604055457517454!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95bccaeaf54e1e3d%3A0xc23c81df59f0215!2sAv.%20Corrientes%202037%2C%20C1437%20Cdad.%20Aut%C3%B3noma%20de%20Buenos%20Aires!5e0!3m2!1ses!2sar!4v1761607575882!5m2!1ses!2sar"
+                            height="600"
+                            style="border: 2px solid grey; border-radius: 5px; box-shadow: 3px 3px 5px grey"
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                    <div class="formulario">
+                        <form action="action_page.php">
+
+                            <label for="fname">Nombre</label>
+                            <input type="text" id="fname" name="firstname" placeholder="Tu nombre..">
+
+                            <label for="lname">Apellido</label>
+                            <input type="text" id="lname" name="lastname" placeholder="Tu apellido..">
+
+                            <label for="country">País</label>
+                            <select id="country" name="country">
+                                <option value="argentina">Argentina</option>
+                                <option value="chile">Chile</option>
+                                <option value="paraguay">Paraguay</option>
+                            </select>
+
+                            <label for="subject">Tu consulta</label>
+                            <textarea id="subject" name="subject" placeholder="Escribe algo.."
+                                style="height:200px"></textarea>
+
+                            <input type="submit" value="Enviar">
+                        </form>
+                    </div>
+                </section>
+            </main>
+
+            <footer id="footer">
+                <div class="footer-content">
+                    <p>
+                        &copy; <span id="current-year"></span> Sophors. Todos los derechos reservados.
+                    </p>
+                </div>
+
+            </footer>
+
+            <script>
+                document.getElementById('current-year').textContent = new Date().getFullYear();
+                var acc = document.getElementsByClassName("accordion");
+                var i;
+
+                for (i = 0; i < acc.length; i++) {
+                    acc[i].addEventListener("click", function () {
+                        /* Alterna la clase "active" en el botón */
+                        this.classList.toggle("active");
+
+                        /* Selecciona el panel siguiente */
+                        var panel = this.nextElementSibling;
+
+                        /* Comprueba si el panel ya está abierto (tiene un max-height) */
+                        if (panel.style.maxHeight) {
+                            // Si está abierto, lo cierra (lo vuelve a 0)
+                            panel.style.maxHeight = null;
+                        } else {
+                            // Si está cerrado, lo abre
+                            // Asigna la altura total del contenido del panel
+                            panel.style.maxHeight = panel.scrollHeight + "px";
+                        }
+                    });
+                }
+            </script>
+</body>
+</div>
+
+</html>

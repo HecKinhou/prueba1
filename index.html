@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>SOPHROS | Inicio</title>
+    <link rel="stylesheet" href="./css/estilos.css">
+    <link rel="icon" href="./images/sophros-favicon.png">
+</head>
+
+<body>
+    <div class="contenedor">
+        <header>
+            <h1 id="logo">SOPHROS</h1>
+        </header>
+
+        <main id="bloque-contenido">
+            <div id="separador">
+                <nav>
+                    <ul>
+                        <li><a href="index.html">INICIO</a></li>
+                        <li><a href="#">SERVICIOS</a></li>
+                        <li><a href="./secciones/productos.html">PRODUCTOS</a></li>
+                        <li><a href="#">EMPRESAS</a></li>
+                        <li><a href="./secciones/contacto.html">CONTACTO</a></li>
+                    </ul>
+                </nav>
+            </div>
+
+            <div id="secciones-inicio">
+                <div id="serviciosPC">
+                    <div id="armatupc">
+                        <img src="./images/pc-armar.png" alt="Arma tu PC">
+                        <button class="boton">Arma tu PC</button>
+                    </div>
+                    <div id="compratupc">
+                        <img src="./images/pc-comprar.png" alt="Compra tu PC">
+                        <button class="boton"> Comprá tu PC</button>
+                    </div>
+                </div>
+
+                <section id="destacados">
+                    <h2>PRODUCTOS DESTACADOS</h2>
+                    <img src="./images/destacados.png" usemap="#image-map">
+                    <map name="image-map">
+                        <area target="" alt="destacados-teclado" title="destacados-teclado" href="#"
+                            coords="90,0,181,157,0,158" shape="poly">
+                        <area target="" alt="destacados-ventilador" title="destacados-ventilador" href="#"
+                            coords="283,1,101,0,193,157" shape="poly">
+                        <area target="" alt="destacados-mouse" title="destacados-mouse" href="#"
+                            coords="462,1,282,1,372,157" shape="poly">
+                        <area target="" alt="destacados-mouse-2" title="destacados-mouse-2" href="#"
+                            coords="372,157,192,156,282,311" shape="poly">
+                        <area target="" alt="destacados-auriculares" title="destacados-auriculares" href="#"
+                            coords="474,-1,383,158,564,156" shape="poly">
+                    </map>
+                </section>
+
+                <section id="nosotros">
+                    <div id="sobrenos">
+                        <h2>SOBRE NOSOTROS</h2>
+                        <p>Sophros es una empresa que nace de la necesidad de creación de periféricos los cuáles buscan
+                            una <strong>buena calidad en periféricos ligeros y discretos.</strong> esto junto el abarcar
+                            los componentes de computadora con unos particulares sistemas ventilación optimizados a
+                            evitar problemas de sobrecalentamiento y además un diseño único.
+                            <br>
+                            Debido a esto mismo en Sophros tenemos nuestro apartado de empresas con elementos
+                            exclusivamente para trabajos de oficina. Permitiendo ser mas accesible quitando las
+                            caracteristicas sobrantes en ámibtos laborales.</p>
+                    </div>
+                    <div id="comotrabajamos">
+                        <h2>COMO TRABAJAMOS</h2>
+                        <p>En Sophros conocemos que el mundo de las computadoras no es un campo el cual se sabe de forma
+                            innata. <strong>Por eso nosotros buscamos que nuestros clientes también puedan armar su
+                                computadora sin gastar de más,</strong> esto con ayuda de nuestros equipos de
+                            profesionales que pueden resolver cualquiera de sus dudas o guíarlos en el proceso de
+                            armado, reparación y consultoría sobre el mundo del hardware.
+                            Para optimizar la experiencia y atención tenemos equipos que se encargan exclusivamente al
+                            mundo de las empresas y otro equipo dedicado a aquellos que buscan una experiencia
+                            optimizada en el mundo del gaming.</p>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+
+
+    <footer id="footer">
+        <div class="footer-content">
+            <p>
+                &copy; <span id="current-year"></span> Sophros. Todos los derechos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+
+</body>
+
+</html>
